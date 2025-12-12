@@ -1,0 +1,11 @@
+demo:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: dbt_postgres
+      user: dbt_user
+      password: dbt_password
+      port: 5432
+      dbname: analytics
+      schema: public
